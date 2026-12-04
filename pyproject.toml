@@ -1,5 +1,5 @@
 [project]
-name = "minemeets"
+name = "meetwise"
 version = "0.1.0"
 description = "Production MLOps Multimodal RAG Meeting Intelligence Platform"
 readme = "README.md"

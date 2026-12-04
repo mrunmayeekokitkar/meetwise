@@ -1,5 +1,5 @@
 """
-MineMEETS - Production MLOps Multimodal RAG Meeting Intelligence Platform
+Meetwise - Production MLOps Multimodal RAG Meeting Intelligence Platform
 Gradio-based UI for meeting ingestion and Q&A
 """
 
@@ -171,7 +171,7 @@ def build_overlay_instructions(
     Yes, this is the future "overlay node" payload. AWWW my GAWWD, it's modular.
     """
     return (
-        f"assistant_name={assistant_name or 'MineMEETS Assistant'}\n"
+        f"assistant_name={assistant_name or 'Meetwise Assistant'}\n"
         f"response_style={response_style or 'Clear and concise'}\n"
         f"preferred_language={preferred_language or 'English'}\n"
         f"output_template={output_template or 'default'}"
@@ -218,7 +218,7 @@ def ask_question(
             response = f"## Answer\n{answer}\n\n"
 
             response += "### Assistant Overlay\n"
-            response += f"- Name: {assistant_name or 'MineMEETS Assistant'}\n"
+            response += f"- Name: {assistant_name or 'Meetwise Assistant'}\n"
             response += f"- Style: {response_style or 'Clear and concise'}\n"
             response += f"- Language: {preferred_language or 'English'}\n"
 
@@ -296,14 +296,14 @@ def create_interface():
     """
 
     with gr.Blocks(
-        title="MineMEETS - MLOps Meeting Intelligence",
+        title="Meetwise - MLOps Meeting Intelligence",
         theme=gr.themes.Soft(),
         css=custom_css,
     ) as app:
         gr.Markdown(
             """
         <div class="hero-card">
-        <h1>🎯 MineMEETS — Multimodal RAG Meeting Intelligence</h1>
+        <h1>🎯 Meetwise — Multimodal RAG Meeting Intelligence</h1>
         <p><b>Production MLOps Platform</b> for processing and querying meeting content across text, audio, and images.</p>
         <p>"Use the Force, but verify with sources." — definitely from the Director's Cut.</p>
         </div>
@@ -375,7 +375,7 @@ def create_interface():
                 with gr.Row():
                     assistant_name_input = gr.Textbox(
                         label="Assistant Name",
-                        value="MineMEETS Assistant",
+                        value="Meetwise Assistant",
                         info="PA overlay node: identity",
                     )
                     preferred_language_input = gr.Textbox(
@@ -449,7 +449,7 @@ def create_interface():
         gr.Markdown(
             """
         ---
-        **MineMEETS** — Built with MLOps best practices | [GitHub](https://github.com/yourusername/MineMEETS)
+        **Meetwise** — Built with MLOps best practices | [GitHub](https://github.com/yourusername/Meetwise)
         """
         )
 
@@ -459,7 +459,7 @@ def create_interface():
 # ==================== Main ====================
 
 if __name__ == "__main__":
-    logger.info("Starting MineMEETS Gradio application...")
+    logger.info("Starting Meetwise Gradio application...")
 
     # Check environment
     if not os.getenv("PINECONE_API_KEY"):

@@ -1,6 +1,6 @@
-# Contributing to MineMEETS
+# Contributing to Meetwise
 
-Thank you for your interest in contributing to MineMEETS! This project focuses on **MLOps best practices** and production-ready ML systems.
+Thank you for your interest in contributing to Meetwise! This project focuses on **MLOps best practices** and production-ready ML systems.
 
 ## Development Setup
 
@@ -14,8 +14,8 @@ Thank you for your interest in contributing to MineMEETS! This project focuses o
 
 1. **Fork and clone the repository**
 ```bash
-git clone https://github.com/yourusername/MineMEETS.git
-cd MineMEETS
+git clone https://github.com/yourusername/Meetwise.git
+cd Meetwise
 ```
 
 2. **Create virtual environment**
@@ -199,4 +199,4 @@ Releases follow semantic versioning:
 
 ---
 
-**Thank you for contributing to MineMEETS!**
+**Thank you for contributing to Meetwise!**

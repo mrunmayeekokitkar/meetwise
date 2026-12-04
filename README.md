@@ -1,6 +1,6 @@
-# MineMEETS — Multimodal RAG Meeting Intelligence Platform (MLOps-Focused)
+# Meetwise — Multimodal RAG Meeting Intelligence Platform (MLOps-Focused)
 
-MineMEETS is a **production-style multimodal RAG system** for processing and retrieving meeting intelligence across **text, audio/video, and visual content**, with an emphasis on **reliable pipelines, vector infrastructure, and operational concerns**.
+Meetwise is a **production-style multimodal RAG system** for processing and retrieving meeting intelligence across **text, audio/video, and visual content**, with an emphasis on **reliable pipelines, vector infrastructure, and operational concerns**.
 
 The project demonstrates **end-to-end ML system deployment practices** using **Pinecone**, Whisper, CLIP, and a locally hosted LLM runtime.
 
@@ -326,7 +326,7 @@ make check
 ### Project Structure
 
 ```
-MineMEETS/
+Meetwise/
 ├── agents/                  # Core pipeline modules
 │   ├── audio_agent.py       # Whisper transcription
 │   ├── image_agent.py       # CLIP image embeddings
@@ -370,7 +370,7 @@ Runs on:
 
 ## 📌 Resume-Ready Description (MLOps Version)
 
-**MineMEETS — Multimodal RAG Meeting Intelligence Platform**
+**Meetwise — Multimodal RAG Meeting Intelligence Platform**
 
 * Built an end-to-end MLOps-oriented pipeline for ingesting, embedding, and retrieving meeting data across text, audio, and images
 * Designed Pinecone-backed vector infrastructure with namespace isolation, metadata filtering, and safe reindexing workflows
@@ -382,7 +382,7 @@ Runs on:
 
 ## 🎤 Interview Explanation (30 Seconds)
 
-> "MineMEETS is an MLOps-focused multimodal RAG system. I built ingestion pipelines for text, audio, and images, generated embeddings with Whisper and CLIP, and indexed everything in Pinecone using meeting-scoped namespaces. The emphasis was on operational reliability — reprocessing, metadata filtering, latency monitoring, and safe deletion — rather than model experimentation. It's containerized, tested, and has CI/CD integrated."
+> "Meetwise is an MLOps-focused multimodal RAG system. I built ingestion pipelines for text, audio, and images, generated embeddings with Whisper and CLIP, and indexed everything in Pinecone using meeting-scoped namespaces. The emphasis was on operational reliability — reprocessing, metadata filtering, latency monitoring, and safe deletion — rather than model experimentation. It's containerized, tested, and has CI/CD integrated."
 
 **This answer demonstrates production ML engineering skills.**
 

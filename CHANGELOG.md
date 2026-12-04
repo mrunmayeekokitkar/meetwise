@@ -1,4 +1,4 @@
-# MineMEETS Changelog
+# Meetwise Changelog
 
 All notable changes to this project will be documented in this file.
 
@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.1.0] - 2026-01-31
 
 ### Added
-- Initial release of MineMEETS MLOps platform
+- Initial release of Meetwise MLOps platform
 - Multimodal RAG pipeline for text, audio, and image processing
 - Pinecone vector database integration with namespace isolation
 - Whisper audio transcription pipeline
@@ -94,5 +94,5 @@ This release emphasizes **production ML systems** over research:
 
 ---
 
-[Unreleased]: https://github.com/yourusername/MineMEETS/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/yourusername/MineMEETS/releases/tag/v0.1.0
+[Unreleased]: https://github.com/yourusername/Meetwise/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/yourusername/Meetwise/releases/tag/v0.1.0

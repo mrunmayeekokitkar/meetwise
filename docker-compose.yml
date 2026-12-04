@@ -1,9 +1,9 @@
 version: '3.8'
 
 services:
-  minemeets:
+  meetwise:
     build: .
-    container_name: minemeets-app
+    container_name: meetwise-app
     ports:
       - "7860:7860"
     environment:
@@ -17,11 +17,11 @@ services:
       - whisper-cache:/app/.cache/whisper
     restart: unless-stopped
     networks:
-      - minemeets-network
+      - meetwise-network
 
 volumes:
   whisper-cache:
 
 networks:
-  minemeets-network:
+  meetwise-network:
     driver: bridge

@@ -1,4 +1,4 @@
-# MineMEETS - Quick Start Guide
+# Meetwise - Quick Start Guide
 
 **Production MLOps Multimodal RAG Platform — Get Running in 5 Minutes**
 
@@ -36,8 +36,8 @@ Before starting, ensure you have:
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/MineMEETS.git
-cd MineMEETS
+git clone https://github.com/yourusername/Meetwise.git
+cd Meetwise
 
 # Create virtual environment
 python -m venv venv
@@ -102,7 +102,7 @@ make run
 
 Open: http://localhost:7860
 
-You should see the MineMEETS interface! 🎉
+You should see the Meetwise interface! 🎉
 
 ---
 
@@ -112,8 +112,8 @@ You should see the MineMEETS interface! 🎉
 
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/MineMEETS.git
-cd MineMEETS
+git clone https://github.com/yourusername/Meetwise.git
+cd Meetwise
 
 # Copy and edit .env file
 cp .env.example .env
@@ -352,8 +352,8 @@ environment:
 
 ## 🤝 Get Help
 
-- **Issues:** [GitHub Issues](https://github.com/yourusername/MineMEETS/issues)
-- **Discussions:** [GitHub Discussions](https://github.com/yourusername/MineMEETS/discussions)
+- **Issues:** [GitHub Issues](https://github.com/yourusername/Meetwise/issues)
+- **Discussions:** [GitHub Discussions](https://github.com/yourusername/Meetwise/discussions)
 - **Documentation:** Check ARCHITECTURE.md for internals
 
 ---

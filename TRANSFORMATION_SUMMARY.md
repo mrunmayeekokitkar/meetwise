@@ -1,8 +1,8 @@
-# 🎯 MineMEETS Transformation Complete
+# 🎯 Meetwise Transformation Complete
 
 ## Summary of Changes
 
-I've successfully transformed MineMEETS from a LangChain-heavy research prototype into a **production-focused MLOps platform**. Here's what was done:
+I've successfully transformed Meetwise from a LangChain-heavy research prototype into a **production-focused MLOps platform**. Here's what was done:
 
 ---
 
@@ -257,10 +257,10 @@ I've successfully transformed MineMEETS from a LangChain-heavy research prototyp
 ## 🗣️ Interview-Ready Explanation
 
 **30-Second Version:**
-> "MineMEETS is an MLOps-focused multimodal RAG system. I built ingestion pipelines for text, audio, and images, generated embeddings with Whisper and CLIP, and indexed everything in Pinecone using meeting-scoped namespaces. The emphasis was on operational reliability — reprocessing, metadata filtering, latency monitoring, and safe deletion — rather than model experimentation. It's containerized, has CI/CD, and follows production best practices."
+> "Meetwise is an MLOps-focused multimodal RAG system. I built ingestion pipelines for text, audio, and images, generated embeddings with Whisper and CLIP, and indexed everything in Pinecone using meeting-scoped namespaces. The emphasis was on operational reliability — reprocessing, metadata filtering, latency monitoring, and safe deletion — rather than model experimentation. It's containerized, has CI/CD, and follows production best practices."
 
 **1-Minute Version:**
-> "I designed MineMEETS as a production ML pipeline, not a research project. The system ingests multimodal meeting content — text transcripts, audio recordings, and images — and processes them through deterministic pipelines. For audio, I use Whisper for transcription. For images, CLIP generates visual embeddings. Everything goes into Pinecone with namespace isolation per meeting, which enables safe reprocessing and rollback.
+> "I designed Meetwise as a production ML pipeline, not a research project. The system ingests multimodal meeting content — text transcripts, audio recordings, and images — and processes them through deterministic pipelines. For audio, I use Whisper for transcription. For images, CLIP generates visual embeddings. Everything goes into Pinecone with namespace isolation per meeting, which enables safe reprocessing and rollback.
 >
 > The retrieval layer uses hybrid search — semantic similarity plus keyword search and query expansion — with deterministic ranking. LLM inference runs locally via Ollama, keeping it privacy-preserving. I containerized it with Docker, added CI/CD with GitHub Actions, and included comprehensive testing. The focus was on operational concerns: logging, validation, error handling, and reprocessing support — all the things you need in production ML systems."
 
@@ -294,7 +294,7 @@ I've successfully transformed MineMEETS from a LangChain-heavy research prototyp
 ## 📦 Project Structure
 
 ```
-MineMEETS/
+Meetwise/
 ├── agents/                      # Core ML pipeline modules
 │   ├── __init__.py
 │   ├── audio_agent.py          # Whisper transcription
@@ -429,4 +429,4 @@ This project is now a **professional portfolio piece** that demonstrates:
 
 ---
 
-**Congratulations! MineMEETS is now production-ready. 🚀**
+**Congratulations! Meetwise is now production-ready. 🚀**

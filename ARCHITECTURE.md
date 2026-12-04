@@ -1,4 +1,4 @@
-# MineMEETS System Architecture
+# Meetwise System Architecture
 
 **Production MLOps Architecture for Multimodal RAG System**
 
@@ -6,7 +6,7 @@
 
 ## 📐 System Overview
 
-MineMEETS is designed as a **production-grade ML pipeline** with clear separation of concerns, deterministic processing, and operational observability. This is **not a research prototype** — it's built to demonstrate MLOps best practices.
+Meetwise is designed as a **production-grade ML pipeline** with clear separation of concerns, deterministic processing, and operational observability. This is **not a research prototype** — it's built to demonstrate MLOps best practices.
 
 ---
 
@@ -334,8 +334,8 @@ python app.py
 
 ### Docker (Single Container)
 ```bash
-docker build -t minemeets:latest .
-docker run -p 7860:7860 --env-file .env minemeets:latest
+docker build -t meetwise:latest .
+docker run -p 7860:7860 --env-file .env meetwise:latest
 ```
 
 ### Docker Compose (Production-like)
@@ -470,4 +470,4 @@ db.flush_database()
 
 **Document Version:** 1.0  
 **Last Updated:** January 31, 2026  
-**Author:** MineMEETS Development Team
+**Author:** Meetwise Development Team

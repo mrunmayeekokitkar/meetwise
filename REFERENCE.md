@@ -1,4 +1,4 @@
-# MineMEETS - Quick Reference Card
+# Meetwise - Quick Reference Card
 
 **Production MLOps Multimodal RAG Platform**
 
@@ -32,7 +32,7 @@ make clean                  # Remove generated files
 ## 📦 Project Structure
 
 ```
-MineMEETS/
+Meetwise/
 ├── agents/              # Core pipeline modules
 ├── tests/               # Test suite
 ├── data/raw/            # Input files
@@ -124,12 +124,12 @@ pytest tests/test_llm.py -v         # Single file
 
 ```bash
 # Build
-docker build -t minemeets:latest .
+docker build -t meetwise:latest .
 
 # Run
 docker run -p 7860:7860 \
   --env-file .env \
-  minemeets:latest
+  meetwise:latest
 
 # Compose
 docker-compose up --build

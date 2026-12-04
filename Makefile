@@ -2,7 +2,7 @@
 
 # Default target
 help:
-	@echo "MineMEETS - MLOps Meeting Intelligence Platform"
+	@echo "Meetwise - MLOps Meeting Intelligence Platform"
 	@echo ""
 	@echo "Available targets:"
 	@echo "  install       - Install production dependencies"
@@ -52,7 +52,7 @@ run:
 
 # Build Docker image
 docker-build:
-	docker build -t minemeets:latest .
+	docker build -t meetwise:latest .
 
 # Run application in Docker
 docker-run:
